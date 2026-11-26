@@ -1,3 +1,0 @@
-Confusion Matrix (rows: True, cols: Predicted)
-218 16
-7 383
